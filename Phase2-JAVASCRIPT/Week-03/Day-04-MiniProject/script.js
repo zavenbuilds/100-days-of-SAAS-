@@ -1,7 +1,10 @@
 // Accessing all buttons.
 let boxes = document.querySelectorAll(".box");
 let restart = document.querySelector("#restart");
+let newGame = document.querySelector("#new-game");
 let msg = document.querySelector(".winner-msg");
+let playerO = document.querySelector(".counterO");
+let playerX = document.querySelector(".counterX");
 
 // All Possible Win Patterns respect to the buttons index.
 let winPatterns = [
@@ -18,10 +21,14 @@ let winPatterns = [
 //Turn variable
 let turnO = true;
 
+//Counter Variables for Score Counter.
+let countO = 0;
+let countX = 0;
+
 //Click Action on Boxes/buttons
+let i = 0;
 boxes.forEach((box) => {
   box.addEventListener("click", () => {
-    console.log("Box was Clicked");
     if (turnO) {
       box.innerText = "O";
       box.classList.add("blue");
@@ -34,6 +41,7 @@ boxes.forEach((box) => {
       turnO = true;
     }
     box.disabled = true;
+    i++;
     checkWinner();
   });
 });
@@ -69,13 +77,26 @@ const checkWinner = () => {
     if (pos1Val != "" && pos2Val != "" && pos3Val != "") {
       if (pos1Val === pos2Val && pos2Val === pos3Val) {
         showWinner(pos1Val);
+        if (pos1Val === "X") {
+          ++countX;
+        } else {
+          ++countO;
+        }
+        playerO.innerText = `${countO}`;
+        playerX.innerText = `${countX}`;
       }
+    }
+    if (i === 9 && pos1Val != pos2Val && pos2Val != pos3Val) {
+      drawGame();
     }
   }
 };
 
-// To Restart the Game.
+console.log(countO);
+console.log(countX);
+//Score Counter.
 
+// To Restart the Game.
 //Function to enable all buttons
 const enableBoxes = () => {
   for (let box of boxes) {
@@ -86,8 +107,23 @@ const enableBoxes = () => {
 
 const restartGame = () => {
   turnO = true;
+  i = 0;
   enableBoxes();
   msg.classList.remove("show");
 };
 
 restart.addEventListener("click", restartGame);
+
+//New Game.
+const newgame = () => {
+  turnO = true;
+  i = 0;
+  enableBoxes();
+  msg.classList.remove("show");
+  countO = 0;
+  countX = 0;
+  playerO.innerText = `${countO}`;
+  playerX.innerText = `${countX}`;
+};
+
+newGame.addEventListener("click", newgame);

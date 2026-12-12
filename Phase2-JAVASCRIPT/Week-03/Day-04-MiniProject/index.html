@@ -15,6 +15,16 @@
   <body>
     <header>
       <h1>Tic Tac Toe</h1>
+      <div class="scoreCounter">
+        <div class="board">
+          <div class="player red">X</div>
+          <div class="counterX">0</div>
+        </div>
+        <div class="board">
+          <div class="player blue">O</div>
+          <div class="counterO">0</div>
+        </div>
+      </div>
     </header>
     <main>
       <div class="game">
@@ -28,7 +38,10 @@
         <button class="box"></button>
         <button class="box"></button>
       </div>
-      <button id="restart">Restart Game</button>
+      <div class="btns">
+        <button id="restart">Restart Game</button
+        ><button id="new-game">New Game</button>
+      </div>
       <h2 class="winner-msg"></h2>
     </main>
     <script src="script.js"></script>

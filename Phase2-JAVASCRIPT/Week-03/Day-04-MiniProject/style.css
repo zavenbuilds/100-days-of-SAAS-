@@ -12,6 +12,8 @@ body {
 
 header {
   display: flex;
+  flex-direction: column;
+  gap: 10px;
   align-items: center;
   justify-content: center;
   margin-block: 10px;
@@ -20,6 +22,27 @@ header {
 h1 {
   font-size: 4rem;
   color: #2f3e46;
+}
+
+.scoreCounter {
+  display: flex;
+  gap: 40px;
+}
+
+.board {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  width: 200px;
+  padding: 9px 20px;
+  font-size: 30px;
+  font-family: "Fredoka", sans-serif;
+  font-weight: 600;
+  color: #2f3e46;
+  background-color: #f2e9e4;
+  box-shadow: 0 3px 1rem rgba(0, 0, 0, 0.25);
+  border: none;
+  border-radius: 9px;
 }
 
 main {
@@ -53,14 +76,21 @@ main {
   color: black;
 }
 
-#restart {
+.btns {
+  display: flex;
+  gap: 40px;
+}
+
+#new-game {
   display: grid;
   place-items: center;
   padding: 9px 20px;
+  width: 180px;
+  height: 45px;
   font-size: 22px;
   font-family: "Fredoka", sans-serif;
   font-weight: 600;
-  color: #ca4987;
+  color: #2f3e46;
   background-color: #f2e9e4;
   box-shadow: 0 3px 1rem rgba(0, 0, 0, 0.25);
   border: none;
@@ -68,7 +98,25 @@ main {
   transition: all 0.3s ease;
 }
 
-#restart:hover {
+#restart {
+  display: grid;
+  place-items: center;
+  padding: 9px 20px;
+  width: 180px;
+  height: 45px;
+  font-size: 22px;
+  font-family: "Fredoka", sans-serif;
+  font-weight: 600;
+  color: #2f3e46;
+  background-color: #f2e9e4;
+  box-shadow: 0 3px 1rem rgba(0, 0, 0, 0.25);
+  border: none;
+  border-radius: 9px;
+  transition: all 0.3s ease;
+}
+
+#restart,
+#new-game:hover {
   transform: translateY(-3px);
 }
 
