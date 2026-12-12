@@ -23,6 +23,7 @@ h1 {
 }
 
 main {
+  position: relative;
   display: flex;
   flex-direction: column;
   justify-content: center;
@@ -49,6 +50,7 @@ main {
   font-family: "Fredoka", sans-serif;
   font-size: 6rem;
   font-weight: 800;
+  color: black;
 }
 
 #restart {
@@ -68,4 +70,29 @@ main {
 
 #restart:hover {
   transform: translateY(-3px);
+}
+
+.winner-msg {
+  position: absolute;
+  top: 25%;
+  font-size: 9rem;
+  color: #2f3e46;
+  opacity: 0;
+  visibility: hidden;
+  transition:
+    opacity 0.5s ease-in-out,
+    visibility 0.5s ease-in-out;
+}
+
+.winner-msg.show {
+  opacity: 1;
+  visibility: visible;
+}
+
+.blue {
+  color: #94c0e7;
+}
+
+.red {
+  color: #fbaaca;
 }
