@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Rock Paper Scissor Game</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bungee&family=Fredoka:wght@300..700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <header>
+      <div class="game-title">
+        <h1 id="tilte">Rock Paper Scissor</h1>
+      </div>
+    </header>
+    <main>
+      <div class="choices">
+        <div class="choice" id="rock">
+          <img src="Rock.jpg" />
+        </div>
+        <div class="choice" id="paper">
+          <img src="Paper.jpg" />
+        </div>
+        <div class="choice" id="scissor">
+          <img src="Scissor.jpg" />
+        </div>
+      </div>
+      <div class="score-board">
+        <div class="board">
+          <div>You</div>
+          <div class="user">0</div>
+        </div>
+        <div class="board">
+          <div>Bot</div>
+          <div class="computer">0</div>
+        </div>
+      </div>
+      <div class="msg-container">
+        <p class="msg">Play your move</p>
+      </div>
+    </main>
+    <script src="script.js"></script>
+  </body>
+</html>
