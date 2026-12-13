@@ -115,7 +115,10 @@ main {
   transition: all 0.3s ease;
 }
 
-#restart,
+#restart:hover {
+  transform: translateY(-3px);
+}
+
 #new-game:hover {
   transform: translateY(-3px);
 }

@@ -92,10 +92,6 @@ const checkWinner = () => {
   }
 };
 
-console.log(countO);
-console.log(countX);
-//Score Counter.
-
 // To Restart the Game.
 //Function to enable all buttons
 const enableBoxes = () => {
