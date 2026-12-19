@@ -2,7 +2,7 @@
 
 //01 - Prototypes in Objects.
 // Writing a simple Object
-const student = {
+const myStudent = {
   fullName: "Muhammad Umair",
   marks: 94.5,
   printMarks: function () {
@@ -30,9 +30,8 @@ const aliAhmed2 = {
   },
 };
 
-aliAhmed.__proto__ = employee;
 aliAhmed2.__proto__ = employee;
-
+Object.setPrototypeOf(aliAhmed, employee);
 //02 - Classes in JS
 // Classes are program-code template to create multiple objects
 
@@ -54,3 +53,17 @@ let fortuner = new ToyotaCars();
 fortuner.setBrand("fortuner");
 let lexus = new ToyotaCars();
 lexus.setBrand("lexus");
+
+// constructor() method in classes
+class Student {
+  constructor(name, age) {
+    this.name = name;
+    this.age = age;
+  }
+}
+
+let student1 = new Student("Umair", 19);
+
+let student2 = new Student("Ali", 20);
+
+let student3 = new Student("Ahmed", 18);
