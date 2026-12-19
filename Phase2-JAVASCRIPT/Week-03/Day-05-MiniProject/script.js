@@ -97,8 +97,8 @@ choices.forEach((choice) => {
 });
 
 newGame.addEventListener("click", () => {
-  let userScore = 0;
-  let compScore = 0;
+  userScore = 0;
+  compScore = 0;
   userSc.innerText = `${userScore}`;
   compSc.innerText = `${compScore}`;
   msg.innerText = originalText;
