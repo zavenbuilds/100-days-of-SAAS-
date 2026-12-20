@@ -67,3 +67,78 @@ let student1 = new Student("Umair", 19);
 let student2 = new Student("Ali", 20);
 
 let student3 = new Student("Ahmed", 18);
+
+// 03 - Inheritence in JS.
+//Passing Properties from Parent to child.
+
+class normalPerson {
+  constructor(field) {
+    this.field = field;
+  }
+
+  eat() {
+    console.log(`${this.field} eats`);
+  }
+
+  sleep() {
+    console.log(`${this.field} sleeps`);
+  }
+
+  walk() {
+    console.log(`${this.field} walks`);
+  }
+
+  dress() {
+    console.log("formals");
+  }
+}
+
+class Doctor extends normalPerson {
+  work() {
+    console.log("Helps Patient");
+  }
+
+  dress() {
+    console.log("white coat");
+  }
+}
+
+class Engineer extends normalPerson {
+  work() {
+    console.log("Solve Problems, Build Maps");
+  }
+
+  dress() {
+    console.log("Boiler Suit");
+  }
+}
+
+let MuhammadAhmed = new Doctor("Doctor");
+let MuhammadUzair = new Engineer("Engineer");
+
+// 04 - super() keyword in JS.
+// super() keyword is used to call the constructor of its parent to use the properties and methods of its parents
+class parent {
+  constructor(age) {
+    this.species = "homo specian";
+    this.age = age;
+  }
+
+  eat() {
+    console.log("eat");
+  }
+}
+
+class child extends parent {
+  constructor(name, age) {
+    super(age);
+    this.name = name;
+  }
+
+  sleep() {
+    super.eat();
+    console.log("sleep");
+  }
+}
+
+let myObj = new child("muhammad", 19);
