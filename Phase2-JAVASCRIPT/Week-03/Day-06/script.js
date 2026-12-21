@@ -142,3 +142,32 @@ class child extends parent {
 }
 
 let myObj = new child("muhammad", 19);
+
+// Practice Set 01
+
+let impData = "Secreat - Data";
+class User {
+  constructor(name, email) {
+    this.name = name;
+    this.email = email;
+  }
+
+  viewDate() {
+    console.log("Data:", impData);
+  }
+}
+
+class Admin extends User {
+  constructor(name, email) {
+    super(name, email);
+  }
+  editData() {
+    impData = prompt("Admin is editing Data:");
+  }
+}
+
+let std1 = new User("Ali", "ali@gmail.com");
+
+let std2 = new User("ahmed", "ahmed@gmail.com");
+
+let admin1 = new Admin("ahsan", "ahsan@gmail.com");
